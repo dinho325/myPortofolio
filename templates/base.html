@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block extra_style %}{% endblock %}
+    <title>Document</title>
+</head>
+<body style="background-color: darkslategrey; color: white; margin: 0;">
+    <header style="height: 25px; margin-left: 10%; margin-right: 10%; display: flex; justify-content: space-around; font-size: 22px;border-bottom: solid white 2px;padding: 10px;">
+        <div>Home</div>
+        <div>Projects</div>
+        <div>Diagne 2.0</div>
+        <div>Contact</div>
+    </header>
+    <main>
+        {% block content %}
+
+        {% endblock %}
+    </main>
+    <footer style="text-align: center;border-top: solid 2px white; margin-left: 10%; margin-right: 10%">
+        <div>© 2026 Papa Mamadou Diagne . All rights reserved</div>
+    </footer>
+</body>
+</html>
